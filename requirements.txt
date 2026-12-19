@@ -1,0 +1,9 @@
+# 版本取自筆記本印出的紀錄；執行環境為 Python 3.14.10
+# 沒有寫版本號的套件，筆記本沒有印出版本
+numpy==2.5.5
+pandas==3.1.2
+scikit-learn==1.9.1
+lightgbm==4.7.0
+matplotlib
+ipython
+jupyter
